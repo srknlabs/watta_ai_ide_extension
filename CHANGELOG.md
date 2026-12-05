@@ -1,3 +1,48 @@
+# 0.19.45
+
+- Dismiss the changed-files card and reopen pending reviews. The work log follows new steps smoothly as the agent runs.
+
+# 0.19.44
+
+- Recover once from an interrupted model step in Agent mode using the existing tool results. Unfinished runs show their error in the conversation with a retry action.
+
+# 0.19.43
+
+- Approve network access for one isolated terminal command directly in chat while Full access stays enabled. After an offline network failure, the agent can request a retry of the same command.
+
+# 0.19.42
+
+- Full access now runs local terminal commands, including builds and tests, without a separate prompt in the isolated project terminal on macOS and Linux with Bubblewrap.
+
+# 0.19.41
+
+- Choose workspace permissions in the chat mode menu or an approval prompt. Full access remembers your choice for the trusted workspace, accepts local agent edits with checkpoints, and allows interactions on the open Watta browser page. Terminal, MCP, external file access and site navigation keep their existing permission controls.
+
+# 0.19.40
+
+- Place the live response preview closer to the work log.
+
+# 0.19.39
+
+- Start new chats with your last selected model and chat mode, including after reopening VS Code.
+
+# 0.19.38
+
+- In Agent mode, requests such as “напиши верстку” now require an edit proposal before the agent can finish with a success summary.
+- Match the response preview text size to the activity log and soften its appearance.
+
+# 0.19.37
+
+- Pace the streaming preview independently of incoming text, soften its appearance, and ease scrolling as new lines arrive.
+
+# 0.19.36
+
+- Stream the response in a compact, fixed-height preview that follows new text. The full formatted reply appears when generation finishes.
+
+# 0.19.35
+
+- Preview response text as it arrives. Agent activity now shows when the model is waiting, processing a request, writing, or preparing a tool call.
+
 # 0.19.34
 
 - See how many models match your search and filters out of the full catalog. Sort models and filter by type from compact dropdown menus.
