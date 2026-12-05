@@ -1,3 +1,11 @@
+# 0.19.47
+
+- Review workspace edits against the full user request and its constraints before reporting completion. Keep the original request and conversation references when compacting tool history.
+
+# 0.19.46
+
+- Agent mode now follows through on Russian requests such as “давай создадим файл” when the model initially replies with a promise to make the edit.
+
 # 0.19.45
 
 - Dismiss the changed-files card and reopen pending reviews. The work log follows new steps smoothly as the agent runs.
