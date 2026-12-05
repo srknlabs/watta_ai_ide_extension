@@ -1,3 +1,10 @@
+# 0.19.34
+
+- See how many models match your search and filters out of the full catalog. Sort models and filter by type from compact dropdown menus.
+- Show available models by default, including paid third-party models when a Free account has wallet credit. Models with temporary free access appear under Free and display their Energy estimate.
+- Open Usage in the chat footer to chart requests, Energy, and wallet charges for today, the last 7 days, or the last 30 days. See a per-model breakdown based on the latest 100 requests.
+- Click your name to see your plan, remaining session allowance, reset time, Energy, and wallet balance. The account and usage panels now match the model picker, and the Activity Bar uses the updated Watta logo.
+
 # 0.19.25
 
 - Match the model power filter to the editor's compact menus and support keyboard navigation.
