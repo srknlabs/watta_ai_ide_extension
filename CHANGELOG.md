@@ -1,3 +1,13 @@
+# 0.19.56
+
+- Keep or revert an individual file from the chat summary, including previously applied edits with a matching saved snapshot.
+- Keep file and chat review actions available under Full access. Show changes in the editor without numeric badges.
+- Review one file per row with line counts. Open the working file at its first change, inspect removed code on hover and navigate between changes with CodeLens.
+- Clarify the current task with Enter while the agent works. Choose Add to queue for a separate request. Queues are stored with each chat.
+- Retry temporary model failures and continue truncated replies automatically within a bounded budget.
+- Edit project memory from the Command Palette. Keep recent turns intact and shorten older replies in long chats.
+- Remember network access for local agent commands in a trusted workspace until Full access is disabled or approvals are reset. Failed commands still require confirmation before a retry.
+
 # 0.19.55
 
 - Confirm Full access with Always allow in the permission prompt. Selecting the option alone keeps the prompt open.
@@ -140,11 +150,19 @@
 
 # 0.19.14
 
-- Choose **Always allow** to remember browser navigation to the same origin (scheme, host, and port) in the current workspace across VS Code restarts. Use **Reset Workspace Approvals** in the Command Palette to clear the permission.
-- Navigation to another origin, clicks, form input, and MCP actions still ask separately. Browser navigation requested from Watta Work asks for approval each time.
-- Show the destination URL, improve approval card spacing in narrow panels, and mark skipped and failed actions in the work log.
-- Review proposed file changes in Watta Work before they are applied. The IDE restores pending reviews after a window reload and reports validation errors and review results to Work.
-- Queue task and review updates during a disconnect and send them when the IDE reconnects.
+- Remember browser navigation permission for the approved site in the current workspace. Clear it from the Reset Workspace Approvals command.
+- Show readable navigation labels and URLs, improve approval card spacing in narrow panels, and distinguish skipped or failed actions in the work log.
+
+# 0.19.13
+
+- Keep web Work file proposals separate from workspace files until they are approved.
+- Preserve pending Work reviews through a VS Code window reload.
+- Report IDE validation errors to Work when the requested model cannot start.
+
+# 0.19.12
+
+- Show proposed file changes in Watta Work and report the result when the IDE applies or rejects a decision.
+- Keep task and review events locally while disconnected and resend them when the IDE reconnects.
 
 # 0.19.10
 
@@ -252,6 +270,12 @@
 - Tighten chat action spacing, pinned context and file review controls.
 - Keep the work log open by default with three visible rows, smooth scrolling to new steps, and a top inset shadow when earlier steps are available. Preserve manual scrolling through earlier steps.
 - Rename the Russian work-log heading to «В работе».
+
+## 0.19.26
+
+- Refresh plan access when returning to the editor or opening the model picker after checkout. The current conversation stays open.
+- Resume a rate-limited agent request after a cancellable wait.
+- Use compatible tool selection for Sonnet 5.5 and handle verification-only requests without forcing edits.
 
 ## 0.18.126
 
