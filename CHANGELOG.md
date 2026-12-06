@@ -1,3 +1,23 @@
+# 0.19.52
+
+- Continue paused agent tasks after restarting VS Code in the same workspace and account. Recover the last complete tool round if the editor closes while waiting for a model response. Task checkpoints are encrypted locally and cleared on sign-out.
+
+# 0.19.51
+
+- Continue a paused Agent task from the latest model step after a response interruption or limit. The extension keeps tool results and the work log for up to five paused chats in memory until sign-out or extension restart.
+
+# 0.19.50
+
+- Allow 40 model rounds by default and 12,288 output tokens for xhigh and max reasoning in Agent mode. Extra tokens for truncated edits apply only to the recovery round.
+
+# 0.19.49
+
+- Recover from interruptions on up to three separate agent steps without replaying completed tools. Give empty high-reasoning responses more output room on retry.
+
+# 0.19.48
+
+- Update the README demo to show model selection, the agent’s work log, and the live response preview.
+
 # 0.19.47
 
 - Review workspace edits against the full user request and its constraints before reporting completion. Keep the original request and conversation references when compacting tool history.
