@@ -1,3 +1,8 @@
+# 0.19.55
+
+- Confirm Full access with Always allow in the permission prompt. Selecting the option alone keeps the prompt open.
+- Recover sign-in after an access token expires or a second VS Code window refreshes the session.
+
 # 0.19.54
 
 - Keep green additions and red deletion counts visible in the editor after accepting Watta edits, including Full access. Hover over a deletion marker to inspect the previous text.
