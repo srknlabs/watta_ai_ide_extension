@@ -1,3 +1,11 @@
+# 0.19.54
+
+- Keep green additions and red deletion counts visible in the editor after accepting Watta edits, including Full access. Hover over a deletion marker to inspect the previous text.
+
+# 0.19.53
+
+- Ask all chat models for concise answers by default. Show only the latest progress update while working and keep the final answer focused on the result. Detailed explanations and full code remain available on request.
+
 # 0.19.52
 
 - Continue paused agent tasks after restarting VS Code in the same workspace and account. Recover the last complete tool round if the editor closes while waiting for a model response. Task checkpoints are encrypted locally and cleared on sign-out.
