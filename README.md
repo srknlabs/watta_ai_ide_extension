@@ -10,7 +10,7 @@ Build features, fix bugs, and refactor across files in your editor. Choose your 
 
 **Agent mode is available on Free, Starter, Pro, and Max.** Workspace tools require a compatible model with tool calling. Free accounts can use eligible free models with their included Energy. Check the model picker for current access, pricing, and available tools.
 
-[![Selecting Claude Fable 5.2 in Watta and following the agent as it fixes duplicate orders and runs tests](https://watta.io/apps/vscode/screenshots/20261206-agent/agent.gif)](https://watta.io/apps/vscode/screenshots/20261206-agent/agent.gif)
+[![Selecting Claude Fable 5.2 in Watta and following the agent as it fixes duplicate orders and runs tests](assets/agent.gif)](https://watta.io/apps/vscode/screenshots/20261206-agent/agent.gif)
 
 *Illustrative demo using a sample project.*
 
