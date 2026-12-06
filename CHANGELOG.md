@@ -150,19 +150,11 @@
 
 # 0.19.14
 
-- Remember browser navigation permission for the approved site in the current workspace. Clear it from the Reset Workspace Approvals command.
-- Show readable navigation labels and URLs, improve approval card spacing in narrow panels, and distinguish skipped or failed actions in the work log.
-
-# 0.19.13
-
-- Keep web Work file proposals separate from workspace files until they are approved.
-- Preserve pending Work reviews through a VS Code window reload.
-- Report IDE validation errors to Work when the requested model cannot start.
-
-# 0.19.12
-
-- Show proposed file changes in Watta Work and report the result when the IDE applies or rejects a decision.
-- Keep task and review events locally while disconnected and resend them when the IDE reconnects.
+- Choose **Always allow** to remember browser navigation to the same origin (scheme, host, and port) in the current workspace across VS Code restarts. Use **Reset Workspace Approvals** in the Command Palette to clear the permission.
+- Navigation to another origin, clicks, form input, and MCP actions still ask separately. Browser navigation requested from Watta Work asks for approval each time.
+- Show the destination URL, improve approval card spacing in narrow panels, and mark skipped and failed actions in the work log.
+- Review proposed file changes in Watta Work before they are applied. The IDE restores pending reviews after a window reload and reports validation errors and review results to Work.
+- Queue task and review updates during a disconnect and send them when the IDE reconnects.
 
 # 0.19.10
 
@@ -270,12 +262,6 @@
 - Tighten chat action spacing, pinned context and file review controls.
 - Keep the work log open by default with three visible rows, smooth scrolling to new steps, and a top inset shadow when earlier steps are available. Preserve manual scrolling through earlier steps.
 - Rename the Russian work-log heading to «В работе».
-
-## 0.19.26
-
-- Refresh plan access when returning to the editor or opening the model picker after checkout. The current conversation stays open.
-- Resume a rate-limited agent request after a cancellable wait.
-- Use compatible tool selection for Sonnet 5.5 and handle verification-only requests without forcing edits.
 
 ## 0.18.126
 
