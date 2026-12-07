@@ -1,3 +1,7 @@
+# 0.19.57
+
+- Click a filename to open the first change in the editor. Use the separate comparison icon to open its diff.
+
 # 0.19.56
 
 - Keep or revert an individual file from the chat summary, including previously applied edits with a matching saved snapshot.
