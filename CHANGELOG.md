@@ -1,3 +1,52 @@
+# 0.19.66
+
+- After a temporary model outage following edits or a successful check, allow one delayed recovery with shorter tool history. Keep completed results and the manual continuation fallback.
+
+# 0.19.65
+
+- Keep chat active when staging fails and return the conflict to the agent for correction. Allow resuming after repeated identical edit proposals.
+- Resolve replacements against a single original file version and reject overlapping changes before writing.
+
+# 0.19.64
+
+- Allow fresh browser snapshots after interactions. Redirect redundant calls and save a resumable checkpoint if the loop persists.
+- Save explicitly linked edit steps as soon as the workspace accepts the changes. Keep verification separate.
+
+# 0.19.63
+
+- Show Plan above Activity in the same compact style. Pin the active plan while scrolling, hide or restore it, and collapse it when the run finishes.
+- Accept successful terminal session IDs for matching plan steps. Keep valid progress when another step lacks matching evidence.
+
+# 0.19.62
+
+- Close the changes card when all selected reviews have been accepted or reverted. Keep unresolved files available after errors.
+- Generate contextual AI follow-ups after edits even without a local suggestion. Require a reference to the current request, result or changed file.
+
+# 0.19.61
+
+- Show collapsible plans with tool evidence, restore them with paused tasks and flag outstanding items.
+- Guide bounded repairs after failed checks, invalidate stale results after edits and distinguish running commands from passed checks.
+- Rank a cached workspace file index, surface active Watta sessions and observed ports, and reuse identical running commands.
+- Add optional economy routing for short read-only tasks and a prompt settings menu. Suppress speculative follow-ups.
+
+# 0.19.60
+
+- Accept a suggested follow-up with Tab, dismiss with Escape or type your own prompt. Local by default, with optional model suggestions.
+- Remember recent file paths, task categories and verification outcomes across local agent chats. Review or forget them with Edit Project Memory.
+
+# 0.19.59
+
+- Review direct file deletion requests locally with file selection and explicit Trash confirmation.
+- Keep the agent focused on the latest task, enforce explicit read-only and single-file constraints, and allow blocked tasks to end without forced edits.
+
+# 0.19.58
+
+- Keep Copy beside code and support local PHP servers with network approval on macOS.
+
+- Lead with the outcome and use compact tables for comparisons and verification results across chat modes.
+
+- Keep pasted source together in one collapsible block while leaving questions visible. Adjust green and red edit highlights.
+
 # 0.19.57
 
 - Click a filename to open the first change in the editor. Use the separate comparison icon to open its diff.
