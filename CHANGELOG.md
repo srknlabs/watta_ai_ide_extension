@@ -1,3 +1,14 @@
+# 0.19.68
+
+- Continue productive local agent tasks beyond the initial round budget while preserving the conversation and tool results.
+- Retry temporary stream failures per model round. Shorten older tool history after a context limit and retain the latest results.
+- Keep manual continuation available when automatic recovery runs out or the account needs more Energy or credits.
+
+# 0.19.67
+
+- Keep DeepSeek tool protocol markup out of chat. Recover complete workspace file reads and retry invalid calls through the usual tool interface.
+- Recognize informal Russian implementation requests and guide the agent to make small edits once it has enough context.
+
 # 0.19.66
 
 - After a temporary model outage following edits or a successful check, allow one delayed recovery with shorter tool history. Keep completed results and the manual continuation fallback.
